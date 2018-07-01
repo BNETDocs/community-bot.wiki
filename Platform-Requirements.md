@@ -7,6 +7,8 @@ Community Bot is supported on the following platforms:
 | Debian | 9 (Stretch) |
 | Fedora | 27 |
 | Fedora | 28 |
+| Mac OS X | 10.8+ |
+| macOS | 10.12+ |
 | Windows | 7 |
 | Windows | 8 |
 | Windows | 8.1 |
