@@ -1,0 +1,1 @@
+BNETDocs content is offered as is and without warranty. BNETDocs is not affiliated or partnered with Blizzard Entertainment in absolutely any way. Battle.net™ is a registered trademark of Blizzard Entertainment.
