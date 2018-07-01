@@ -13,3 +13,5 @@ Community Bot is supported on the following platforms:
 | Windows | 10 |
 | Ubuntu | 16.04 LTS |
 | Ubuntu | 18.04 LTS |
+
+Python 3 must be made available to run Community Bot.
